@@ -1,50 +1,50 @@
-# Backend Developer
+# Software Engineer
 
-Java · Spring · System Modernization
+Backend Engineering · System Modernization · AI-assisted Development
 
-I am a backend developer with experience in
-legacy system modernization, database migration,
-and operational troubleshooting.
+I develop and maintain business applications,
+with experience in legacy modernization,
+database migration, and operational troubleshooting.
 
-I focus on understanding systems, identifying
-structural problems, and designing reliable solutions.
+My current focus is reliable software development,
+data integrity, and AI-assisted engineering workflows.
 
 ## Engineering Focus
 
-- Backend Engineering
-- Legacy System Modernization
-- Database Engineering & Data Integrity
-- Development Workflow Automation
-- AI-assisted Software Engineering
-
-## Engineering Principles
-
-- Understand before implementing.
-- Preserve behavior while improving structure.
-- Verify rather than assume.
-- Automate repetitive work, not accountability.
+- Backend architecture and business logic
+- Legacy system modernization
+- Database engineering and data integrity
+- AI-assisted development and verification
+- Development workflow automation
 
 ## Selected Work
 
-### [Engineering Journal](https://github.com/ja2y25n/engineering-journal)
+### MigrationGuard
 
-Technical case studies covering legacy modernization,
-database engineering, backend architecture,
-operational troubleshooting, and AI-assisted development.
+Offline Migration QA Workbench
 
-### [MigrationGuard](https://github.com/ja2y25n/migrationguard)
+A synthetic-data proof of concept exploring
+migration validation, controlled changes,
+and traceable verification evidence.
 
-**Offline Migration QA Workbench**
+### Engineering Journal
 
-A documentation-based engineering project exploring:
+Technical case studies based on software
+development and operational experience.
 
-- Migration data reconciliation
-- Controlled change management
-- Approval-based modification workflows
-- File integrity verification
-- Reproducible QA evidence
+- Legacy system analysis
+- Cross-DBMS migration
+- Authorization architecture
+- Data integrity troubleshooting
+- AI-assisted software engineering
 
-MVP 0.1 · Synthetic-data Proof of Concept
+## Technical Background
+
+Java · Spring · MyBatis · SQL
+
+PostgreSQL · CUBRID · MySQL · Tibero
+
+Python scripting · Node.js prototype development
 
 ---
 
