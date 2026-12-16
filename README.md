@@ -26,15 +26,25 @@ structural problems, and designing reliable solutions.
 
 ## Selected Work
 
-### Engineering Journal
+### [Engineering Journal](https://github.com/ja2y25n/engineering-journal)
 
-Technical decisions, problem-solving experiences,
-and lessons learned from software development.
+Technical case studies covering legacy modernization,
+database engineering, backend architecture,
+operational troubleshooting, and AI-assisted development.
 
-### MigrationGuard
+### [MigrationGuard](https://github.com/ja2y25n/migrationguard)
 
-An engineering case study on migration validation,
-workflow automation, and controlled change management.
+**Offline Migration QA Workbench**
+
+A documentation-based engineering project exploring:
+
+- Migration data reconciliation
+- Controlled change management
+- Approval-based modification workflows
+- File integrity verification
+- Reproducible QA evidence
+
+MVP 0.1 · Synthetic-data Proof of Concept
 
 ---
 
